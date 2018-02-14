@@ -13,5 +13,6 @@ Welcome to the learn-more wiki!
 
 [&what;discover your character](http://www.amp-what.com/?utm_source=Git+Cheatsheet&utm_campaign=Text+Link&utm_medium=web)
 
+https://education.github.com/git-cheat-sheet-education.pdf
 
 [Visual Stuido keyboard shortcuts](http://visualstudioshortcuts.com/2017/)
