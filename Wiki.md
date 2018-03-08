@@ -1,13 +1,13 @@
 # Wiki: Resources, Info, Etc. 
 
-[Pretty Awesome List](https://www.prettyawesomelists.com/)
+|Goodd|Stuff||
+|--|--|--|
+|[Pretty Awesome List](https://www.prettyawesomelists.com/)|[TheMakers.io](http://themakers.io/tools)|[![Code My UI](https://cdn.codemyui.com/wp-content/uploads/2016/12/codemyui-banner.png)](https://codemyui.com/)|
 
-[TheMakers.io](http://themakers.io/tools)
 
 * [Jekyll Themes](http://jekyllthemes.org/)
-* [Code my UI](https://codemyui.com/)
 
-## Design
+### Design
 * [UnDraw](https://undraw.co/)
 
 ### Icons
