@@ -10,3 +10,5 @@
 |Visual Studio||
 |--|---|
 |[Visual Stuido keyboard shortcuts](http://visualstudioshortcuts.com/2017/)|
+
+![Visual Html5](https://files.fabien-berini.fr/public/CheatSheet/HTML5.jpg)
