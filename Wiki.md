@@ -2,20 +2,33 @@
 
 |Goodd|Stuff||
 |--|--|--|
-|[Pretty Awesome List](https://www.prettyawesomelists.com/)|[TheMakers.io](http://themakers.io/tools)|[![Code My UI](https://cdn.codemyui.com/wp-content/uploads/2016/12/codemyui-banner.png)](https://codemyui.com/)|
+|[Pretty Awesome List](https://www.prettyawesomelists.com/)|[TheMakers.io](http://themakers.io/tools)|[Code My UI](https://codemyui.com/)|
 [Git How To](https://githowto.com/)|
 
 * [Jekyll Themes](http://jekyllthemes.org/)
-
-### Design
 * [UnDraw](https://undraw.co/)
 
 ### Icons
+* [Favicon from sites](http://favicongrabber.com/) `favicon`
 * [Icon Scout](https://iconscout.com)
 * [Real Favicon Generator](https://realfavicongenerator.net/)
 * [MaterializeCss Icons](http://materializecss.com/icons.html)
 * 
 
+# Programming and Coding
+### Ruby
+- [Rail Tutorial](https://www.railstutorial.org/book/beginning)
+
+### Open Source
+- [Open Source Guide](https://opensource.guide/)
+
+### Interactive Learn to Code
+** [Code Academy](https://www.codecademy.com)
+** [Free Code Camp](https://www.freecodecamp.org)
+** [Udacity](https://www.udacity.com)
+** [Code School](https://www.codeschool.com)
+
+## Other
 * [User Experience topic on Product Hunt](https://www.producthunt.com/topics/user-experience)
 * [Product Manual](https://www.productmanual.co/?ref=producthunt)
 * [The Stacks](http://thestacks.im/?ref=producthunt)
