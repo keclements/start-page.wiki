@@ -28,7 +28,7 @@
 * [Icon Scout](https://iconscout.com)
 * [Real Favicon Generator](https://realfavicongenerator.net/)
 * [MaterializeCss Icons](http://materializecss.com/icons.html)
-* [My Icon Finder](http://www.myiconfinder.com/)
+* [![My Icon Finder](http://www.myiconfinder.com/assets/images/favicon.ico)](http://www.myiconfinder.com/)
 * [![icon8](https://maxst.icons8.com/favicon.ico)](https://icons8.com)
 
 # Programming and Coding
