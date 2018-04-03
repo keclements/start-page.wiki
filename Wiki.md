@@ -1,5 +1,8 @@
 # Wiki: Resources, Info, Etc. 
 
+
+
+
 |Goodd|Stuff||
 |--|--|--|
 |[Pretty Awesome List](https://www.prettyawesomelists.com/)|[TheMakers.io](http://themakers.io/tools)|[Code My UI](https://codemyui.com/)|
@@ -13,7 +16,8 @@
 * [Icon Scout](https://iconscout.com)
 * [Real Favicon Generator](https://realfavicongenerator.net/)
 * [MaterializeCss Icons](http://materializecss.com/icons.html)
-* 
+* [My Icon Finder](http://www.myiconfinder.com/)
+* [![icon8](https://maxst.icons8.com/favicon.ico)](https://icons8.com)
 
 # Programming and Coding
 ### Ruby
