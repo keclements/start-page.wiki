@@ -23,13 +23,14 @@
 * [Jekyll Themes](http://jekyllthemes.org/)
 * [UnDraw](https://undraw.co/)
 
-### Icons
+### Emoji, Favicons, Icons
+* [Emoji Copy](https://www.emojicopy.com/) `emoji`
 * [Favicon from sites](http://favicongrabber.com/) `favicon`
-* [Icon Scout](https://iconscout.com)
+* [Icon Scout](https://iconscout.com) `icon`
 * [Real Favicon Generator](https://realfavicongenerator.net/)
 * [MaterializeCss Icons](http://materializecss.com/icons.html)
-* [![My Icon Finder](http://www.myiconfinder.com/assets/images/favicon.ico)](http://www.myiconfinder.com/)
-* [![icon8](https://maxst.icons8.com/favicon.ico)](https://icons8.com)
+* [![My Icon Finder](http://www.myiconfinder.com/assets/images/favicon.ico)](http://www.myiconfinder.com/) `icons`
+* [![icon8](https://maxst.icons8.com/favicon.ico)](https://icons8.com) `icons`
 
 # Programming and Coding
 ### Ruby
