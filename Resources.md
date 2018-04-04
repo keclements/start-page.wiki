@@ -1,27 +1,18 @@
-##### Web Apps
-[telegra.ph](http://telegra.ph), 
+|CSS|HTML|xx|xx|
+|----|----|----|----|
+|<a href="https://css-tricks.com/snippets/css/complete-guide-grid/ ">guide to css</a>|<a href="https://css-tricks.com/snippets/html/">html</a>|3|4|
 
-##### Code Tutorials & Reference
-<a href="https://css-tricks.com/snippets/css/complete-guide-grid/ ">complete gude to css</a>, 
-<a href="https://css-tricks.com/snippets/html/">html</a>
-
-
-##### Github Related
-###### Jekyll
-<a href="https://jekyllthemes.io">Jekyll Themes</a><br> 
 
 ###### Cool Things to Make
 <a href="https://github.com/hoveeman/music-cards">RFID raspberry pi project tutorial that is cool</a>
 
 
 
-|Goodd|Stuff||
+||||
 |--|--|--|
 |[Pretty Awesome List](https://www.prettyawesomelists.com/)|[TheMakers.io](http://themakers.io/tools)|[Code My UI](https://codemyui.com/)|
-[Git How To](https://githowto.com/)|
-
-* [Jekyll Themes](http://jekyllthemes.org/)
-* [UnDraw](https://undraw.co/)
+[Git How To](https://githowto.com/)|[Jekyll Themes](http://jekyllthemes.org/)|[UnDraw](https://undraw.co/)|
+|<a href="https://jekyllthemes.io">Jekyll Themes</a>|[telegra.ph](http://telegra.ph)`app`|
 
 ### Emoji, Favicons, Icons
 * [Emoji Copy](https://www.emojicopy.com/) `emoji`
